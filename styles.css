@@ -1,0 +1,33 @@
+header img{
+    height : 100px;
+}
+header{
+    text-align: center;
+    color: #;
+    background-color: #FFD8DF;
+    border-radius: 10px 10px;
+    font-family: 'Montserrat Alternates';font-size: 15px;
+}
+nav{
+    margin-top: 10px;
+    padding: 10px;
+    box-shadow: 5px;
+}
+nav a{
+    text-decoration: none;
+    color: ;
+    padding: 5px 30px;
+    font-size: 15px;
+    font-family:'Montserrat Alternates' ;
+}
+nav a:hover{
+    color:  #132440;
+    background-color: #9CC6DB;
+    border-radius: 5px 5px 5px 5px;
+    transition: 0.5s;
+}
+nav i.material-icons{
+    font-size: 13px;
+}
+
+
